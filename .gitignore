@@ -2,3 +2,8 @@
 Thumbs.db
 desktop.ini
 *.log
+
+# Local archives, backups, and deploy zips (not needed on Cloudflare Pages)
+_archive/
+again all new exported/
+*.zip
