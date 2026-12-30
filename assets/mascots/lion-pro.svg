@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 276" width="256" height="276" role="img" aria-label="YT Helper Pro Lion Head with Golden Crown">
+  <!-- Golden 3-point royal crown -->
+  <polygon points="88,42 168,42 162,30 94,30" fill="#D97706"/>
+  <polygon points="88,42 128,42 128,30 94,30" fill="#F59E0B"/>
+  <polygon points="94,30 110,30 82,10" fill="#FBBF24"/>
+  <polygon points="110,30 96,20 82,10" fill="#D97706"/>
+  <polygon points="110,30 128,30 128,2" fill="#FDE047"/>
+  <polygon points="128,30 146,30 128,2" fill="#F59E0B"/>
+  <polygon points="146,30 162,30 174,10" fill="#F59E0B"/>
+  <polygon points="146,30 160,20 174,10" fill="#B45309"/>
+
+  <!-- Locked-in lion head -->
+  <g transform="translate(0, 20)">
+    <polygon points="128,8 84,30 128,42" fill="#D97706"/>
+    <polygon points="128,8 172,30 128,42" fill="#B45309"/>
+    <polygon points="84,30 128,42 98,42" fill="#F59E0B"/>
+    <polygon points="172,30 128,42 158,42" fill="#92400E"/>
+
+    <polygon points="84,30 48,60 98,42" fill="#B45309"/>
+    <polygon points="48,60 28,116 78,94" fill="#D97706"/>
+    <polygon points="48,60 98,42 78,94" fill="#F59E0B"/>
+    <polygon points="28,116 40,174 78,142" fill="#9A3412"/>
+    <polygon points="28,116 78,94 78,142" fill="#7C2D12"/>
+    <polygon points="40,174 76,216 96,178" fill="#78350F"/>
+    <polygon points="40,174 78,142 96,178" fill="#9A3412"/>
+
+    <polygon points="172,30 208,60 158,42" fill="#92400E"/>
+    <polygon points="208,60 228,116 178,94" fill="#B45309"/>
+    <polygon points="208,60 158,42 178,94" fill="#D97706"/>
+    <polygon points="228,116 216,174 178,142" fill="#7C2D12"/>
+    <polygon points="228,116 178,94 178,142" fill="#63260F"/>
+    <polygon points="216,174 180,216 160,178" fill="#63260F"/>
+    <polygon points="216,174 178,142 160,178" fill="#78350F"/>
+
+    <polygon points="76,216 128,248 96,178" fill="#78350F"/>
+    <polygon points="180,216 128,248 160,178" fill="#63260F"/>
+    <polygon points="96,178 128,248 160,178" fill="#9A3412"/>
+
+    <polygon points="74,60 98,52 90,78" fill="#F59E0B"/>
+    <polygon points="74,60 90,78 72,76" fill="#78350F"/>
+    <polygon points="182,60 158,52 166,78" fill="#D97706"/>
+    <polygon points="182,60 166,78 184,76" fill="#5C240E"/>
+
+    <polygon points="98,68 158,68 128,108" fill="#FBBF24"/>
+    <polygon points="98,68 78,94 128,108" fill="#F59E0B"/>
+    <polygon points="158,68 178,94 128,108" fill="#D97706"/>
+
+    <polygon points="78,94 108,116 90,130" fill="#78350F"/>
+    <polygon points="178,94 148,116 166,130" fill="#63260F"/>
+    <polygon points="78,94 128,108 108,116" fill="#D97706"/>
+    <polygon points="178,94 128,108 148,116" fill="#B45309"/>
+
+    <polygon points="94,114 108,118 100,124" fill="#1C1917"/>
+    <polygon points="162,114 148,118 156,124" fill="#1C1917"/>
+    <polygon points="98,115 101,116 99,118" fill="#FDE047"/>
+    <polygon points="158,115 155,116 157,118" fill="#FDE047"/>
+
+    <polygon points="128,108 108,116 114,152" fill="#F59E0B"/>
+    <polygon points="128,108 148,116 142,152" fill="#D97706"/>
+    <polygon points="128,108 114,152 142,152" fill="#FBBF24"/>
+
+    <polygon points="90,130 108,116 114,152" fill="#D97706"/>
+    <polygon points="166,130 148,116 142,152" fill="#B45309"/>
+    <polygon points="90,130 114,152 96,178" fill="#F59E0B"/>
+    <polygon points="166,130 142,152 160,178" fill="#D97706"/>
+
+    <polygon points="128,152 96,178 128,186" fill="#FEF3C7"/>
+    <polygon points="128,152 160,178 128,186" fill="#FDE68A"/>
+    <polygon points="114,152 142,152 128,168" fill="#1C1917"/>
+    <polygon points="108,188 148,188 128,208" fill="#292524"/>
+    <polygon points="128,188 148,188 128,208" fill="#1C1917"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YT Helper Lion Roaring on a Rock">
+  <!-- Rock -->
+  <polygon points="20,232 98,192 186,194 244,232" fill="#475569" />
+  <polygon points="98,192 186,194 214,218 60,218" fill="#334155" />
+  <polygon points="20,232 60,218 98,192" fill="#64748B" />
+  <polygon points="186,194 244,232 214,218" fill="#1E293B" />
+  <polygon points="60,218 214,218 198,240 42,240" fill="#1E293B" />
+
+  <!-- Roar bursts -->
+  <polygon points="30,68 42,58 24,48 16,60" fill="#FDE047" />
+  <polygon points="44,44 58,34 38,24 30,36" fill="#F59E0B" />
+  <polygon points="22,92 38,88 22,76 10,84" fill="#FBBF24" />
+
+  <!-- Far legs -->
+  <polygon points="148,148 164,148 176,196 158,196" fill="#B45309" />
+  <polygon points="104,152 120,152 114,196 96,196" fill="#B45309" />
+
+  <!-- Body -->
+  <polygon points="96,104 164,108 184,136 164,156 108,158 88,134" fill="#F59E0B" />
+  <polygon points="96,104 164,108 134,138" fill="#FBBF24" />
+  <polygon points="164,108 184,136 134,138" fill="#D97706" />
+  <polygon points="134,138 184,136 164,156" fill="#B45309" />
+
+  <!-- Tail -->
+  <polygon points="184,136 208,104 214,108 188,142" fill="#D97706" />
+  <polygon points="208,104 222,92 224,104 214,108" fill="#78350F" />
+
+  <!-- Near legs -->
+  <polygon points="104,142 124,142 120,198 100,198" fill="#FBBF24" />
+  <polygon points="124,142 120,198 112,198 114,142" fill="#D97706" />
+  <polygon points="158,144 178,144 190,196 170,196" fill="#F59E0B" />
+
+  <!-- Mane -->
+  <polygon points="74,66 116,64 134,98 122,146 84,142 66,104" fill="#9A3412" />
+  <polygon points="74,66 116,64 96,102" fill="#B45309" />
+  <polygon points="116,64 134,98 96,102" fill="#78350F" />
+  <polygon points="66,104 96,102 84,142" fill="#7C2D12" />
+  <polygon points="96,102 122,146 84,142" fill="#B45309" />
+
+  <!-- Head & open roar mouth -->
+  <polygon points="56,74 92,66 96,98 64,108" fill="#FBBF24" />
+  <polygon points="56,74 64,108 42,98" fill="#F59E0B" />
+  <polygon points="42,98 64,108 58,120 38,112" fill="#1C1917" />
+  <polygon points="44,114 62,114 56,124 42,120" fill="#FEF3C7" />
+  <polygon points="78,60 92,56 90,72" fill="#D97706" />
+  <polygon points="64,84 72,82 70,88" fill="#1C1917" />
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WA Workspace Pro Mammoth Exporting Golden Report">
+  <!-- Subtle ground shadow -->
+  <polygon points="84,214 212,214 198,206 96,206" fill="#0F172A" opacity="0.09"/>
+
+  <!-- Far legs (deep espresso) -->
+  <polygon points="104,158 124,158 118,210 100,210" fill="#2E190C"/>
+  <polygon points="164,158 184,158 188,210 170,210" fill="#2E190C"/>
+
+  <!-- Mammoth torso (crisp interlocking origami facets) -->
+  <polygon points="102,102 150,94 188,116 146,136" fill="#8F572B"/>
+  <polygon points="102,102 146,136 104,156" fill="#784723"/>
+  <polygon points="146,136 188,116 202,142 162,162" fill="#5E361B"/>
+  <polygon points="104,156 146,136 162,162 124,168" fill="#452613"/>
+  <polygon points="162,162 202,142 194,168" fill="#2E190C"/>
+  <!-- Shaggy underbelly fringe -->
+  <polygon points="124,168 142,165 134,178" fill="#2E190C"/>
+  <polygon points="142,165 162,162 152,178" fill="#452613"/>
+
+  <!-- Tail -->
+  <polygon points="202,142 216,174 209,178 196,148" fill="#2E190C"/>
+
+  <!-- Near legs -->
+  <polygon points="118,158 140,158 136,212 116,212" fill="#5E361B"/>
+  <polygon points="118,158 136,212 140,158" fill="#452613"/>
+  <polygon points="178,156 198,156 200,212 180,212" fill="#5E361B"/>
+  <polygon points="178,156 198,156 190,212" fill="#452613"/>
+
+  <!-- Head & woolly dome -->
+  <polygon points="74,98 106,86 128,118 96,134" fill="#8F572B"/>
+  <polygon points="74,98 96,134 72,130" fill="#784723"/>
+  <polygon points="96,134 128,118 118,152" fill="#5E361B"/>
+  <!-- Shaggy dark ear -->
+  <polygon points="106,86 142,102 128,136" fill="#2E190C"/>
+  <polygon points="106,86 128,118 128,136" fill="#452613"/>
+
+  <!-- Crisp 3-point golden crown (matching uploaded mammoth) -->
+  <polygon points="80,92 108,84 106,76 78,84" fill="#D97706"/>
+  <polygon points="78,84 82,66 90,80" fill="#F59E0B"/>
+  <polygon points="90,80 91,58 99,78" fill="#FDE047"/>
+  <polygon points="99,78 106,63 106,76" fill="#F59E0B"/>
+
+  <!-- Raised triumphant trunk (smooth continuous S-curve) -->
+  <polygon points="74,124 94,132 82,146 66,142" fill="#784723"/>
+  <polygon points="74,124 82,146 94,132" fill="#5E361B"/>
+  <polygon points="66,142 82,146 62,148 52,136" fill="#452613"/>
+  <polygon points="52,136 62,148 48,126 58,122" fill="#5E361B"/>
+  <polygon points="52,136 48,126 42,112 52,110" fill="#784723"/>
+  <polygon points="48,126 58,122 52,110 42,112" fill="#8F572B"/>
+  <polygon points="42,112 52,110 54,94 44,94" fill="#784723"/>
+  <polygon points="44,94 54,94 56,82 48,84" fill="#5E361B"/>
+  <polygon points="48,84 56,82 60,78 52,79" fill="#452613"/>
+
+  <!-- Sweeping angular gold tusk -->
+  <polygon points="96,140 74,162 66,154 88,136" fill="#D97706"/>
+  <polygon points="74,162 66,154 46,156 54,168" fill="#F59E0B"/>
+  <polygon points="46,156 54,168 38,144" fill="#FDE047"/>
+
+  <!-- Eye -->
+  <polygon points="84,116 94,113 92,121" fill="#2E190C"/>
+  <polygon points="87,115 90,114 89,117" fill="#FDE047"/>
+
+  <!-- Gleaming golden export envelope -->
+  <g transform="rotate(-14 54 68)">
+    <polygon points="28,48 80,48 80,82 28,82" fill="#D97706"/>
+    <polygon points="28,48 54,68 28,82" fill="#F59E0B"/>
+    <polygon points="80,48 54,68 80,82" fill="#B45309"/>
+    <polygon points="28,48 54,68 80,48" fill="#FDE047"/>
+  </g>
+  <polygon points="90,40 93,49 102,52 93,55 90,64 87,55 78,52 87,49" fill="#FDE047"/>
+  <polygon points="18,36 20,42 26,44 20,46 18,52 16,46 10,44 16,42" fill="#FBBF24"/>
+</svg>

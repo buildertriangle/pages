@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy &amp; Rules — WA Workspace</title>
+    <link rel="stylesheet" href="docs.css" />
+  </head>
+  <body>
+    <header class="docs-topbar">
+      <a class="brand-group" href="index.html">
+        <img class="brand-logo" src="../../assets/mascots/elephant-logo.webp" alt="WA Workspace logo" />
+        <span class="brand-name">WA Workspace</span>
+        <span class="version-tag">v2.52</span>
+      </a>
+      <div class="topbar-right">
+        <a class="hub-link" href="index.html">← Back to Hub</a>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <aside class="docs-sidebar" aria-label="Documentation pages">
+        <div class="sidebar-heading">Help Center</div>
+        <a class="nav-link" href="index.html">Overview Hub</a>
+        <a class="nav-link" href="index.html#workflow">3-Step Workflow</a>
+        <a class="nav-link" href="index.html#upgrade">WA Workspace Pro</a>
+        <a class="nav-link active" href="rules-and-privacy.html">Privacy &amp; Rules</a>
+        <a class="nav-link" href="#terms">Terms of Service</a>
+      </aside>
+
+      <main class="docs-main">
+        <section class="doc-card hero-card">
+          <img
+            class="hero-mascot"
+            src="../../assets/mascots/elephant-shield.webp"
+            alt="WA Workspace privacy shield elephant"
+          />
+          <div class="hero-body">
+            <h1>Privacy, Permissions &amp; Rules</h1>
+            <p class="muted">
+              Every permission in <code>manifest.json</code> and every local-first guarantee, documented plainly.
+            </p>
+          </div>
+        </section>
+
+        <section class="doc-card">
+          <h2>Exact <code>manifest.json</code> Permissions</h2>
+          <div class="doc-table-wrap">
+            <table class="doc-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Why It Is Needed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>sidePanel</code></td>
+                  <td>Hosts the Side Panel workspace alongside WhatsApp Web.</td>
+                </tr>
+                <tr>
+                  <td><code>activeTab</code></td>
+                  <td>Accesses the active tab only when you explicitly click <strong>Scan</strong>.</td>
+                </tr>
+                <tr>
+                  <td><code>scripting</code></td>
+                  <td>
+                    Runs on-demand extraction in WhatsApp Web's <code>MAIN</code> world (with DOM fallback if needed).
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>storage</code></td>
+                  <td>Stores your local <code>lid_cache</code> and session snapshots inside Chrome local storage.</td>
+                </tr>
+                <tr>
+                  <td><code>downloads</code></td>
+                  <td>
+                    Saves exported files locally and powers <strong>Open</strong> / <strong>Show in Folder</strong>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>host_permissions: ["https://web.whatsapp.com/*"]</code></td>
+                  <td>
+                    Strictly scoped to WhatsApp Web—no external domains, no <code>&lt;all_urls&gt;</code>, no
+                    <code>externally_connectable</code>.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="doc-card">
+          <h2>Local-First &amp; Safety Guarantees</h2>
+          <div class="rule-box">
+            <strong>Local-First Architecture</strong>
+            <span>Your data stays inside your Chrome browser and your local Downloads folder.</span>
+          </div>
+          <ul class="doc-list">
+            <li>
+              <strong>No External Network Calls:</strong> No <code>fetch()</code>, <code>XMLHttpRequest</code>, or
+              <code>sendBeacon()</code> calls to external servers anywhere in the extension.
+            </li>
+            <li>
+              <strong>No Background Polling:</strong> No periodic timers or background scraping—extraction runs strictly
+              on demand.
+            </li>
+            <li><strong>Read-Only Helper:</strong> No auto-messaging or bulk-sending capabilities.</li>
+            <li>
+              <strong>No Online / Last-Seen Tracking:</strong> Only shows existing local
+              <code>Last chat</code> metadata.
+            </li>
+            <li>
+              <strong>No Exposed LIDs:</strong> Internal <code>@lid</code> identifiers are resolved under the hood and
+              kept out of exported files.
+            </li>
+          </ul>
+        </section>
+
+        <section id="terms" class="doc-card">
+          <h2>Terms of Service</h2>
+          <p class="muted">
+            WA Workspace Standard is a local-first productivity utility that runs inside your browser.
+          </p>
+          <ul class="doc-list">
+            <li>
+              <strong>Permitted Use:</strong> Export and organize only WhatsApp data you already have lawful access to
+              in your own WhatsApp Web session.
+            </li>
+            <li>
+              <strong>No Spam or Abuse:</strong> Do not use exported contact lists for unsolicited bulk messaging,
+              harassment, or scraping services you do not own.
+            </li>
+            <li>
+              <strong>Local Responsibility:</strong> Because your exports stay on your device, you are responsible for
+              securing any spreadsheets, PDFs, or vCards saved to your Downloads folder.
+            </li>
+          </ul>
+        </section>
+
+        <footer class="manual-footer">
+          Use this thoughtfully — if you spam or hurt people with it, may your Excel formulas always return
+          <code>#REF!</code>.
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

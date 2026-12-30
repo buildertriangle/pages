@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WA Workspace Pro Mammoth Sleeping by Ice Mountain and Campfire">
+  <!-- Background snow-capped Ice Age peaks -->
+  <polygon points="168,42 104,190 172,190" fill="#334155"/>
+  <polygon points="168,42 172,190 232,190" fill="#1E293B"/>
+  <polygon points="168,42 146,94 162,84 170,100" fill="#F8FAFC"/>
+  <polygon points="168,42 170,100 184,86 196,94" fill="#CBD5E1"/>
+
+  <polygon points="212,96 172,190 214,190" fill="#475569"/>
+  <polygon points="212,96 214,190 250,190" fill="#1E293B"/>
+  <polygon points="212,96 197,130 210,122 214,132" fill="#E2E8F0"/>
+  <polygon points="212,96 214,132 226,124" fill="#94A3B8"/>
+
+  <!-- Subtle ground shadow facet -->
+  <polygon points="18,194 244,194 226,184 36,184" fill="#0F172A" opacity="0.10"/>
+
+  <!-- Floating golden sparkles -->
+  <polygon points="62,58 65,69 76,72 65,75 62,86 59,75 48,72 59,69" fill="#F59E0B"/>
+  <polygon points="90,38 92,46 100,48 92,50 90,58 88,50 80,48 88,46" fill="#FDE047"/>
+
+  <!-- Curled sleeping mammoth body (shared vertices) -->
+  <polygon points="88,128 134,112 164,130 132,152" fill="#8F572B"/>
+  <polygon points="134,112 164,130 182,162 152,158" fill="#784723"/>
+  <polygon points="132,152 164,130 152,158" fill="#5E361B"/>
+  <polygon points="152,158 182,162 178,190 144,190" fill="#452613"/>
+  <polygon points="132,152 152,158 144,190 112,190" fill="#5E361B"/>
+  <polygon points="88,128 132,152 112,190 88,170" fill="#452613"/>
+  <polygon points="112,190 144,190 128,174" fill="#2E190C"/>
+  <!-- Tucked tail -->
+  <polygon points="182,162 194,180 186,186 178,172" fill="#2E190C"/>
+
+  <!-- Curled front leg tucked in -->
+  <polygon points="88,170 112,190 82,192 78,178" fill="#2E190C"/>
+
+  <!-- Resting head -->
+  <polygon points="62,134 94,118 112,144 82,154" fill="#8F572B"/>
+  <polygon points="62,134 82,154 58,162" fill="#784723"/>
+  <polygon points="82,154 112,144 96,174" fill="#5E361B"/>
+  <polygon points="58,162 82,154 78,178" fill="#452613"/>
+  <!-- Folded ear -->
+  <polygon points="94,118 122,126 112,158" fill="#2E190C"/>
+  <polygon points="94,118 112,144 112,158" fill="#452613"/>
+
+  <!-- Golden 3-point crown resting on dome -->
+  <polygon points="66,126 92,118 90,112 68,120" fill="#D97706"/>
+  <polygon points="68,120 72,106 79,116" fill="#F59E0B"/>
+  <polygon points="79,116 80,98 86,114" fill="#FDE047"/>
+  <polygon points="86,114 91,103 90,112" fill="#F59E0B"/>
+
+  <!-- Curled sleeping trunk (smooth tapering low-poly ridge) -->
+  <polygon points="58,154 78,152 68,170 49,169" fill="#784723"/>
+  <polygon points="58,154 68,170 78,152" fill="#8F572B"/>
+  <polygon points="49,169 68,170 66,184 52,184" fill="#5E361B"/>
+  <polygon points="49,169 66,184 52,184" fill="#452613"/>
+  <polygon points="52,184 66,184 78,192 60,193" fill="#5E361B"/>
+  <polygon points="66,184 78,192 86,186 76,180" fill="#452613"/>
+  <polygon points="78,192 86,186 84,179 76,180" fill="#2E190C"/>
+
+  <!-- Sweeping faceted gold tusk -->
+  <polygon points="74,164 58,178 52,172 68,160" fill="#D97706"/>
+  <polygon points="58,178 52,172 42,162 50,178" fill="#F59E0B"/>
+  <polygon points="42,162 50,178 39,166" fill="#FDE047"/>
+
+  <!-- Closed peaceful eye -->
+  <path d="M72,148 Q78,153 84,148" fill="none" stroke="#2E190C" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Warm low-poly campfire -->
+  <polygon points="20,194 56,184 58,190 22,200" fill="#452613"/>
+  <polygon points="22,184 58,194 56,200 20,190" fill="#2E190C"/>
+  <polygon points="39,144 24,188 39,188" fill="#EA580C"/>
+  <polygon points="39,144 39,188 54,188" fill="#F97316"/>
+  <polygon points="39,158 29,188 39,188" fill="#F59E0B"/>
+  <polygon points="39,158 39,188 49,188" fill="#FBBF24"/>
+  <polygon points="39,170 34,188 44,188" fill="#FEF08A"/>
+  <polygon points="32,132 35,136 32,140 29,136" fill="#FBBF24"/>
+  <polygon points="46,122 48,125 46,128 44,125" fill="#FDE047"/>
+</svg>

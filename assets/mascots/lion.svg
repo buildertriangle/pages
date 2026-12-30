@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YT Helper Low-Poly Lion Mascot">
+  <!-- Top mane crown -->
+  <polygon points="128,26 104,54 152,54" fill="#D97706"/>
+  <polygon points="128,26 90,46 104,54" fill="#B45309"/>
+  <polygon points="128,26 166,46 152,54" fill="#B45309"/>
+
+  <!-- Outer mane upper -->
+  <polygon points="90,46 62,72 104,54" fill="#92400E"/>
+  <polygon points="166,46 194,72 152,54" fill="#92400E"/>
+  <polygon points="62,72 44,116 86,96" fill="#B45309"/>
+  <polygon points="194,72 212,116 170,96" fill="#B45309"/>
+  <polygon points="62,72 104,54 86,96" fill="#D97706"/>
+  <polygon points="194,72 152,54 170,96" fill="#D97706"/>
+
+  <!-- Outer mane mid -->
+  <polygon points="44,116 54,162 84,138" fill="#92400E"/>
+  <polygon points="212,116 202,162 172,138" fill="#92400E"/>
+  <polygon points="44,116 86,96 84,138" fill="#78350F"/>
+  <polygon points="212,116 170,96 172,138" fill="#78350F"/>
+
+  <!-- Outer mane lower -->
+  <polygon points="54,162 84,198 100,168" fill="#78350F"/>
+  <polygon points="202,162 172,198 156,168" fill="#78350F"/>
+  <polygon points="54,162 84,138 100,168" fill="#B45309"/>
+  <polygon points="202,162 172,138 156,168" fill="#B45309"/>
+  <polygon points="84,198 128,226 100,168" fill="#92400E"/>
+  <polygon points="172,198 128,226 156,168" fill="#92400E"/>
+  <polygon points="100,168 128,226 156,168" fill="#B45309"/>
+
+  <!-- Ears -->
+  <polygon points="86,66 106,62 96,84" fill="#F59E0B"/>
+  <polygon points="86,66 96,84 82,82" fill="#78350F"/>
+  <polygon points="170,66 150,62 160,84" fill="#F59E0B"/>
+  <polygon points="170,66 160,84 174,82" fill="#78350F"/>
+
+  <!-- Forehead -->
+  <polygon points="104,76 152,76 128,108" fill="#FBBF24"/>
+  <polygon points="104,76 86,96 128,108" fill="#F59E0B"/>
+  <polygon points="152,76 170,96 128,108" fill="#D97706"/>
+
+  <!-- Brow ridges -->
+  <polygon points="86,96 112,114 96,126" fill="#78350F"/>
+  <polygon points="170,96 144,114 160,126" fill="#78350F"/>
+  <polygon points="86,96 128,108 112,114" fill="#D97706"/>
+  <polygon points="170,96 128,108 144,114" fill="#B45309"/>
+
+  <!-- Eyes -->
+  <polygon points="98,112 110,115 104,119" fill="#1C1917"/>
+  <polygon points="158,112 146,115 152,119" fill="#1C1917"/>
+  <polygon points="101,113 103,113.5 102,115" fill="#FDE047"/>
+  <polygon points="155,113 153,113.5 154,115" fill="#FDE047"/>
+
+  <!-- Nose bridge & cheeks -->
+  <polygon points="128,108 112,114 118,144" fill="#F59E0B"/>
+  <polygon points="128,108 144,114 138,144" fill="#D97706"/>
+  <polygon points="128,108 118,144 138,144" fill="#FBBF24"/>
+
+  <polygon points="96,126 112,114 118,144" fill="#D97706"/>
+  <polygon points="160,126 144,114 138,144" fill="#B45309"/>
+  <polygon points="84,138 96,126 100,168" fill="#B45309"/>
+  <polygon points="172,138 160,126 156,168" fill="#92400E"/>
+  <polygon points="96,126 118,144 100,168" fill="#F59E0B"/>
+  <polygon points="160,126 138,144 156,168" fill="#D97706"/>
+
+  <!-- Nose -->
+  <polygon points="116,144 140,144 128,158" fill="#292524"/>
+  <polygon points="128,144 140,144 128,158" fill="#1C1917"/>
+
+  <!-- Muzzle & chin -->
+  <polygon points="100,168 116,144 128,158" fill="#FEF3C7"/>
+  <polygon points="156,168 140,144 128,158" fill="#FDE68A"/>
+  <polygon points="100,168 128,158 128,176" fill="#FDE68A"/>
+  <polygon points="156,168 128,158 128,176" fill="#FCD34D"/>
+  <polygon points="110,178 128,176 146,178 128,194" fill="#44403C"/>
+  <polygon points="128,176 146,178 128,194" fill="#292524"/>
+</svg>

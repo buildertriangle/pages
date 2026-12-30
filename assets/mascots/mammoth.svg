@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="WA Workspace Pro Mammoth mascot">
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <!-- Outer ears (deep teal & indigo) -->
+  <polygon points="34,76 80,58 76,128" fill="#0F766E"/>
+  <polygon points="34,76 76,128 46,142" fill="#115E59"/>
+  <polygon points="46,142 76,128 84,158" fill="#134E4A"/>
+  <polygon points="222,76 176,58 180,128" fill="#0F766E"/>
+  <polygon points="222,76 180,128 210,142" fill="#115E59"/>
+  <polygon points="210,142 180,128 172,158" fill="#134E4A"/>
+  <!-- Gold inner ear accents -->
+  <polygon points="62,74 78,66 76,104" fill="#F59E0B"/>
+  <polygon points="194,74 178,66 180,104" fill="#F59E0B"/>
+
+  <!-- Crown / woolly dome -->
+  <polygon points="128,30 88,52 128,62" fill="#1E3A8A"/>
+  <polygon points="128,30 168,52 128,62" fill="#1D4ED8"/>
+  <polygon points="128,30 112,48 128,50" fill="#FBBF24"/>
+  <polygon points="128,30 144,48 128,50" fill="#F59E0B"/>
+  <polygon points="88,52 72,88 106,82" fill="#0F766E"/>
+  <polygon points="168,52 184,88 150,82" fill="#0F766E"/>
+  <polygon points="88,52 128,62 106,82" fill="#1D4ED8"/>
+  <polygon points="168,52 128,62 150,82" fill="#2563EB"/>
+
+  <!-- Forehead & cheeks -->
+  <polygon points="128,62 106,82 128,118" fill="#1E40AF"/>
+  <polygon points="128,62 150,82 128,118" fill="#1E3A8A"/>
+  <polygon points="106,82 72,88 86,126" fill="#115E59"/>
+  <polygon points="150,82 184,88 170,126" fill="#115E59"/>
+  <polygon points="106,82 86,126 112,138" fill="#134E4A"/>
+  <polygon points="150,82 170,126 144,138" fill="#134E4A"/>
+  <polygon points="106,82 128,118 112,138" fill="#0F766E"/>
+  <polygon points="150,82 128,118 144,138" fill="#0D9488"/>
+
+  <!-- Trunk -->
+  <polygon points="112,138 128,118 144,138" fill="#1E3A8A"/>
+  <polygon points="112,138 128,138 114,174" fill="#1D4ED8"/>
+  <polygon points="144,138 128,138 142,174" fill="#1E40AF"/>
+  <polygon points="128,138 114,174 128,178" fill="#0F766E"/>
+  <polygon points="128,138 142,174 128,178" fill="#115E59"/>
+  <polygon points="114,174 128,178 118,206" fill="#1E3A8A"/>
+  <polygon points="142,174 128,178 136,204" fill="#1D4ED8"/>
+  <polygon points="118,206 136,204 148,214" fill="#0F766E"/>
+  <polygon points="148,214 136,204 156,196" fill="#115E59"/>
+
+  <!-- Curved metallic gold tusks -->
+  <polygon points="102,136 86,144 68,176 84,174" fill="#F59E0B"/>
+  <polygon points="102,136 84,174 96,158" fill="#D97706"/>
+  <polygon points="68,176 84,174 58,204 48,194" fill="#FBBF24"/>
+  <polygon points="58,204 48,194 42,176 52,184" fill="#FDE68A"/>
+
+  <polygon points="154,136 170,144 188,176 172,174" fill="#F59E0B"/>
+  <polygon points="154,136 172,174 160,158" fill="#D97706"/>
+  <polygon points="188,176 172,174 198,204 208,194" fill="#FBBF24"/>
+  <polygon points="198,204 208,194 214,176 204,184" fill="#FDE68A"/>
+
+  <!-- Geometric eyes -->
+  <polygon points="94,114 106,108 104,120" fill="#0F172A"/>
+  <polygon points="162,114 150,108 152,120" fill="#0F172A"/>
+  <polygon points="98,113 102,111 101,115" fill="#FDE68A"/>
+  <polygon points="158,113 154,111 155,115" fill="#FDE68A"/>
+</svg>

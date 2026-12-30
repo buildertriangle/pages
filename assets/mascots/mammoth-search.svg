@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WA Workspace Pro Mammoth Searching">
+  <!-- Subtle ground shadow -->
+  <polygon points="84,214 212,214 198,206 96,206" fill="#0F172A" opacity="0.09"/>
+
+  <!-- Far legs -->
+  <polygon points="104,158 124,158 118,210 100,210" fill="#2E190C"/>
+  <polygon points="164,158 184,158 188,210 170,210" fill="#2E190C"/>
+
+  <!-- Torso -->
+  <polygon points="102,102 150,94 188,116 146,136" fill="#8F572B"/>
+  <polygon points="102,102 146,136 104,156" fill="#784723"/>
+  <polygon points="146,136 188,116 202,142 162,162" fill="#5E361B"/>
+  <polygon points="104,156 146,136 162,162 124,168" fill="#452613"/>
+  <polygon points="162,162 202,142 194,168" fill="#2E190C"/>
+  <polygon points="124,168 142,165 134,178" fill="#2E190C"/>
+  <polygon points="142,165 162,162 152,178" fill="#452613"/>
+
+  <!-- Tail -->
+  <polygon points="202,142 216,174 209,178 196,148" fill="#2E190C"/>
+
+  <!-- Near legs -->
+  <polygon points="118,158 140,158 136,212 116,212" fill="#5E361B"/>
+  <polygon points="118,158 136,212 140,158" fill="#452613"/>
+  <polygon points="178,156 198,156 200,212 180,212" fill="#5E361B"/>
+  <polygon points="178,156 198,156 190,212" fill="#452613"/>
+
+  <!-- Head & dome -->
+  <polygon points="74,98 106,86 128,118 96,134" fill="#8F572B"/>
+  <polygon points="74,98 96,134 72,130" fill="#784723"/>
+  <polygon points="96,134 128,118 118,152" fill="#5E361B"/>
+  <!-- Ear -->
+  <polygon points="106,86 142,102 128,136" fill="#2E190C"/>
+  <polygon points="106,86 128,118 128,136" fill="#452613"/>
+
+  <!-- Crisp 3-point golden crown -->
+  <polygon points="80,92 108,84 106,76 78,84" fill="#D97706"/>
+  <polygon points="78,84 82,66 90,80" fill="#F59E0B"/>
+  <polygon points="90,80 91,58 99,78" fill="#FDE047"/>
+  <polygon points="99,78 106,63 106,76" fill="#F59E0B"/>
+
+  <!-- Trunk holding magnifying glass (smooth gripping curve) -->
+  <polygon points="74,124 94,132 82,146 66,142" fill="#784723"/>
+  <polygon points="74,124 82,146 94,132" fill="#5E361B"/>
+  <polygon points="66,142 82,146 66,147 56,136" fill="#452613"/>
+  <polygon points="56,136 66,147 54,124 62,120" fill="#5E361B"/>
+  <polygon points="56,136 54,124 50,108 58,106" fill="#784723"/>
+  <polygon points="50,108 58,106 64,98 56,98" fill="#8F572B"/>
+  <polygon points="56,98 64,98 68,104 60,106" fill="#452613"/>
+
+  <!-- Sweeping angular gold tusk -->
+  <polygon points="96,140 74,162 66,154 88,136" fill="#D97706"/>
+  <polygon points="74,162 66,154 46,156 54,168" fill="#F59E0B"/>
+  <polygon points="46,156 54,168 38,144" fill="#FDE047"/>
+
+  <!-- Eye -->
+  <polygon points="84,116 94,113 92,121" fill="#2E190C"/>
+  <polygon points="87,115 90,114 89,117" fill="#FDE047"/>
+
+  <!-- Faceted golden magnifying glass -->
+  <polygon points="58,98 68,106 62,116 52,108" fill="#B45309"/>
+  <polygon points="46,44 66,52 74,72 66,92 46,100 26,92 18,72 26,52" fill="#BAE6FD" opacity="0.45"/>
+  <polygon points="32,58 46,50 40,70" fill="#FFFFFF" opacity="0.75"/>
+  <polygon points="46,44 66,52 74,72 66,92 46,100 26,92 18,72 26,52" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="46,44 66,52 74,72" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

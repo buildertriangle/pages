@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WA Workspace Pro Mammoth Privacy Shield">
+  <!-- Subtle ground shadow -->
+  <polygon points="44,214 218,214 206,206 58,206" fill="#0F172A" opacity="0.09"/>
+
+  <!-- Far legs -->
+  <polygon points="72,158 92,158 86,210 68,210" fill="#2E190C"/>
+  <polygon points="132,158 152,158 156,210 138,210" fill="#2E190C"/>
+
+  <!-- Torso -->
+  <polygon points="68,116 106,94 154,102 110,136" fill="#8F572B"/>
+  <polygon points="154,102 110,136 152,156" fill="#784723"/>
+  <polygon points="68,116 110,136 94,162 54,142" fill="#5E361B"/>
+  <polygon points="110,136 152,156 132,168 94,162" fill="#452613"/>
+  <polygon points="54,142 94,162 62,168" fill="#2E190C"/>
+  <polygon points="114,165 132,168 122,178" fill="#2E190C"/>
+  <polygon points="94,162 114,165 104,178" fill="#452613"/>
+
+  <!-- Tail -->
+  <polygon points="54,142 40,174 47,178 60,148" fill="#2E190C"/>
+
+  <!-- Near legs -->
+  <polygon points="58,156 78,156 76,212 56,212" fill="#5E361B"/>
+  <polygon points="58,156 78,156 66,212" fill="#452613"/>
+  <polygon points="116,158 138,158 140,212 120,212" fill="#5E361B"/>
+  <polygon points="116,158 138,158 128,212" fill="#452613"/>
+
+  <!-- Head & dome -->
+  <polygon points="150,86 182,98 160,134 128,118" fill="#8F572B"/>
+  <polygon points="182,98 184,130 160,134" fill="#784723"/>
+  <polygon points="128,118 160,134 138,152" fill="#5E361B"/>
+  <!-- Ear -->
+  <polygon points="150,86 114,102 128,136" fill="#2E190C"/>
+  <polygon points="150,86 128,118 128,136" fill="#452613"/>
+
+  <!-- Crisp 3-point golden crown -->
+  <polygon points="148,84 176,92 178,84 150,76" fill="#D97706"/>
+  <polygon points="150,76 150,63 157,78" fill="#F59E0B"/>
+  <polygon points="157,78 165,58 166,80" fill="#FDE047"/>
+  <polygon points="166,80 174,66 178,84" fill="#F59E0B"/>
+
+  <!-- Trunk resting protectively behind shield (smooth graceful taper) -->
+  <polygon points="162,130 182,126 184,148 168,148" fill="#784723"/>
+  <polygon points="162,130 168,148 182,126" fill="#5E361B"/>
+  <polygon points="168,148 184,148 180,168 166,166" fill="#5E361B"/>
+  <polygon points="168,148 180,168 166,166" fill="#452613"/>
+  <polygon points="166,166 180,168 172,184 160,178" fill="#452613"/>
+  <polygon points="160,178 172,184 160,190 154,182" fill="#2E190C"/>
+
+  <!-- Sweeping gold tusk -->
+  <polygon points="160,140 178,158 188,150 166,134" fill="#D97706"/>
+  <polygon points="178,158 188,150 198,138 186,154" fill="#FDE047"/>
+
+  <!-- Eye -->
+  <polygon points="172,116 162,113 164,121" fill="#2E190C"/>
+  <polygon points="169,115 166,114 167,117" fill="#FDE047"/>
+
+  <!-- Low-poly golden security shield with padlock -->
+  <polygon points="204,126 240,140 236,184 204,212 172,184 168,140" fill="#D97706"/>
+  <polygon points="204,126 168,140 172,184 204,212" fill="#F59E0B"/>
+  <polygon points="204,135 232,146 229,180 204,203" fill="#F59E0B"/>
+  <polygon points="204,135 176,146 179,180 204,203" fill="#FBBF24"/>
+  <!-- Padlock -->
+  <path d="M196,164 V157 C196,151 212,151 212,157 V164" fill="none" stroke="#92400E" stroke-width="4" stroke-linecap="round"/>
+  <rect x="192" y="163" width="24" height="20" rx="3" fill="#92400E"/>
+  <circle cx="204" cy="171" r="2.6" fill="#FDE047"/>
+  <rect x="202.7" y="172" width="2.6" height="5.5" rx="1" fill="#FDE047"/>
+</svg>

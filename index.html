@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triangle Builder — Local-First Browser Tools</title>
+  <meta name="description" content="Small local-first, zero-telemetry Chrome extensions built from real student problems. No servers, no sign-ups, no tracking.">
+  <link rel="icon" type="image/svg+xml" href="assets/triangle-logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/triangle-logo.svg" alt="" class="tb-logo">
+        <span>Triangle Builder</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="wa-standard/">WA Standard</a>
+        <a href="wa-pro/">WA Pro</a>
+        <a href="yt-helper/">YT Helper</a>
+        <a href="yt-helper-pro/">YT Pro</a>
+        <a href="pricing.html">Pricing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Split Hero -->
+    <section class="hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">Manifest V3 · Local-First · Zero Telemetry</span>
+        <h1>Small browser tools built from real student problems.</h1>
+        <p>
+          Every Triangle Builder extension runs strictly inside your browser tab—no external developer servers, no account sign-ups, and zero telemetry. Just quiet, practical utilities designed to respect your data and your time.
+        </p>
+        <div class="btn-group">
+          <a href="#lineup" class="btn">Explore Tools</a>
+          <a href="#story" class="btn btn-secondary">Read the Story</a>
+        </div>
+      </div>
+
+      <div class="parade-card" aria-label="Mascot Parade">
+        <div class="parade-grid">
+          <a href="wa-standard/" class="parade-tile tile-wa">
+            <img src="assets/mascots/elephant-logo.webp" alt="WA Workspace Standard Elephant mascot">
+            <span>WA Standard</span>
+          </a>
+          <a href="wa-pro/" class="parade-tile tile-wa-pro">
+            <img src="assets/mascots/mammoth.svg" alt="WA Workspace Pro Mammoth mascot">
+            <span>WA Pro</span>
+          </a>
+          <a href="yt-helper/" class="parade-tile tile-yt">
+            <img src="assets/mascots/lion.svg" alt="YT Helper Standard Lion mascot">
+            <span>YT Helper</span>
+          </a>
+          <a href="yt-helper-pro/" class="parade-tile tile-yt-pro">
+            <img src="assets/mascots/lion-pro.svg" alt="YT Helper Pro Royal Lion mascot">
+            <span>YT Helper Pro</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. The Triangle Builder Story -->
+    <section id="story" class="story-section" aria-label="The Triangle Builder Story">
+      <div class="story-header">
+        <span class="eyebrow">How It Started</span>
+        <h2>The Triangle Builder Story</h2>
+        <p>Three pieces behind why these local-first tools exist.</p>
+      </div>
+      <div class="story-triangle">
+        <article class="story-card story-teal">
+          <img src="assets/mascots/elephant-guide.webp" alt="Elephant guide mascot" class="story-mascot">
+          <span class="story-step">01 · Club</span>
+          <h3>1 · Built for a Real Club</h3>
+          <p>
+            Started as a student sorting WhatsApp group lists for a college club—then realizing, <em>&ldquo;If this saves me time here, why not make it for everyone?&rdquo;</em>
+          </p>
+        </article>
+        <article class="story-card story-amber">
+          <img src="assets/mascots/lion-run.svg" alt="Running lion mascot" class="story-mascot">
+          <span class="story-step">02 · Focus</span>
+          <h3>2 · Built for Real Distractions</h3>
+          <p>
+            As a student always getting distracted on YouTube while studying, YT Helper started as a simple, quiet tool to protect focus.
+          </p>
+        </article>
+        <article class="story-card story-gold">
+          <img src="assets/mascots/mammoth-guide.svg" alt="Mammoth guide mascot" class="story-mascot">
+          <span class="story-step">03 · Craft</span>
+          <h3>3 · Built with Gemini</h3>
+          <p>
+            Using Gemini to help write the code, debug edge cases, and design these low-poly animal mascots—turning weekend scripts into clean local-first extensions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. The Extension Lineup -->
+    <section id="lineup" aria-label="The Extension Lineup">
+      <div class="section-head">
+        <span class="eyebrow">The Extension Lineup</span>
+        <h2>Four tools, one local-first standard</h2>
+        <p>Browse each extension’s overview, transparent privacy policy, and support documentation.</p>
+      </div>
+
+      <div class="lineup-grid">
+        <article class="lineup-card lineup-wa">
+          <div class="suite-card-top">
+            <div class="mascot-frame">
+              <img src="assets/mascots/elephant-logo.webp" alt="WA Workspace Standard Elephant mascot">
+            </div>
+            <div class="badge-group">
+              <span class="tier-badge tier-free">Free</span>
+              <span class="tier-badge">Standard</span>
+            </div>
+          </div>
+          <h3>WA Workspace (Standard)</h3>
+          <div class="mascot-label">Mascot: Elephant · Free Baseline</div>
+          <p>
+            Organize WhatsApp Web group participants, match offline contact CSVs locally, and export clean Excel (.xlsx) and print-ready PDF summaries.
+          </p>
+          <div class="lineup-links">
+            <a href="wa-standard/">Overview</a>
+            <a href="wa-standard/privacy.html">Privacy</a>
+            <a href="wa-standard/support.html">Support</a>
+          </div>
+        </article>
+
+        <article class="lineup-card lineup-wa-pro">
+          <div class="suite-card-top">
+            <div class="mascot-frame">
+              <img src="assets/mascots/mammoth.svg" alt="WA Workspace Pro Mammoth mascot">
+            </div>
+            <div class="badge-group">
+              <span class="tier-badge tier-soon">Will Come / TBA</span>
+              <span class="tier-badge tier-pro">Pro</span>
+            </div>
+          </div>
+          <h3>WA Workspace Pro</h3>
+          <div class="mascot-label">Mascot: Mammoth · Exploring Timed Pass</div>
+          <p>
+            Planned upgrade for bulk multi-group exports and richer formatting workflows—still 100% local-first, with no fixed launch date until tested and live.
+          </p>
+          <div class="lineup-links">
+            <a href="wa-pro/">Overview</a>
+            <a href="wa-pro/privacy.html">Privacy</a>
+            <a href="wa-pro/support.html">Support</a>
+          </div>
+        </article>
+
+        <article class="lineup-card lineup-yt">
+          <div class="suite-card-top">
+            <div class="mascot-frame">
+              <img src="assets/mascots/lion.svg" alt="YT Helper Lion mascot">
+            </div>
+            <div class="badge-group">
+              <span class="tier-badge tier-soon">Will Come / TBA</span>
+              <span class="tier-badge">Standard</span>
+            </div>
+          </div>
+          <h3>YT Helper</h3>
+          <div class="mascot-label">Mascot: Lion · In Development</div>
+          <p>
+            A simple, quiet YouTube companion built to protect study focus—organizing your experience locally with zero watch-history tracking.
+          </p>
+          <div class="lineup-links">
+            <a href="yt-helper/">Overview</a>
+            <a href="yt-helper/privacy.html">Privacy</a>
+            <a href="yt-helper/support.html">Support</a>
+          </div>
+        </article>
+
+        <article class="lineup-card lineup-yt-pro">
+          <div class="suite-card-top">
+            <div class="mascot-frame">
+              <img src="assets/mascots/lion-pro.svg" alt="YT Helper Pro Royal Lion mascot">
+            </div>
+            <div class="badge-group">
+              <span class="tier-badge tier-soon">Will Come / TBA</span>
+              <span class="tier-badge tier-pro">Pro</span>
+            </div>
+          </div>
+          <h3>YT Helper Pro</h3>
+          <div class="mascot-label">Mascot: Royal Lion · Exploring Timed Pass</div>
+          <p>
+            Future Pro edition exploring deeper local productivity presets and controls—no fake countdowns or unconfirmed prices until ready.
+          </p>
+          <div class="lineup-links">
+            <a href="yt-helper-pro/">Overview</a>
+            <a href="yt-helper-pro/privacy.html">Privacy</a>
+            <a href="yt-helper-pro/support.html">Support</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Pricing & Why It Isn't All Free -->
+    <section id="pricing" class="pricing-section" aria-label="Pricing and Philosophy">
+      <div class="section-head">
+        <span class="eyebrow">Honest Roadmap &amp; Pricing</span>
+        <h2>Pricing &amp; Why It Isn’t All Free</h2>
+        <p>Transparent about what stays free, what’s planned, and why maintaining good software takes support.</p>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>A quick honest note:</strong> Inspired by an idea popularized by <strong>Harkirat Singh (100xDevs)</strong> and indie builders—<em>if I am doing a genuinely good job and maintaining reliable software, the full Pro work cannot stay free forever.</em> Keeping a clean Free baseline lets anyone use the core tool, while optional future Pro passes help keep everything maintained without ads, tracking, or selling user data.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <span class="tier-badge tier-free" style="align-self:flex-start;">Free Baseline</span>
+          <div class="price-amount">Free</div>
+          <div class="price-sub">WA Workspace Standard</div>
+          <ul class="price-list">
+            <li>Group participant organization</li>
+            <li>Offline CSV contact matching</li>
+            <li>Local Excel (.xlsx) &amp; PDF exports</li>
+            <li>Zero telemetry, no account required</li>
+          </ul>
+          <a href="wa-standard/" class="btn btn-secondary" style="justify-content:center;width:100%;">Open WA Standard</a>
+        </div>
+
+        <div class="price-card price-featured">
+          <span class="tier-badge tier-pro" style="align-self:flex-start;">Will Come / TBA</span>
+          <div class="price-amount">TBA</div>
+          <div class="price-sub">WA Workspace Pro · Optional Timed Pass</div>
+          <ul class="price-list">
+            <li>Exploring bulk multi-group exports</li>
+            <li>Richer local formatting workflows</li>
+            <li>Optional timed access pass (no price yet)</li>
+            <li>Still 100% local-first &amp; private</li>
+          </ul>
+          <a href="pricing.html" class="btn" style="justify-content:center;width:100%;">View Pricing Roadmap</a>
+        </div>
+
+        <div class="price-card">
+          <span class="tier-badge tier-soon" style="align-self:flex-start;">Will Come / TBA</span>
+          <div class="price-amount">TBA</div>
+          <div class="price-sub">YT Helper &amp; YT Helper Pro</div>
+          <ul class="price-list">
+            <li>Distraction-reducing YouTube tools</li>
+            <li>Local presets &amp; focus controls</li>
+            <li>No fixed launch date until tested</li>
+            <li>Zero watch-history tracking</li>
+          </ul>
+          <a href="pricing.html" class="btn btn-secondary" style="justify-content:center;width:100%;">View Pricing Roadmap</a>
+        </div>
+      </div>
+
+      <div class="coming-next-card">
+        <div>
+          <span class="tier-badge tier-soon" style="margin-bottom:10px;display:inline-block;">Coming Next / To Be Made</span>
+          <h3>Companion Application (Planned Down the Line)</h3>
+          <p>
+            Beyond browser extensions, a standalone companion application is also planned down the line to tie local-first workflows together. No fixed promises, dates, or pricing until it is actually built and tested.
+          </p>
+        </div>
+        <a href="pricing.html" class="btn btn-secondary">See Roadmap</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Triangle Builder. Not affiliated with WhatsApp, Meta, YouTube, or Google.</p>
+      <p><a href="pricing.html">Pricing</a> · <a href="wa-standard/privacy.html">WA Privacy</a> · <a href="yt-helper/privacy.html">YT Privacy</a> · <a href="wa-standard/support.html">Support</a></p>
+    </div>
+  </footer>
+</body>
+</html>

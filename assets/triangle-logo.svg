@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Triangle Builder logo">
+  <defs>
+    <filter id="tb-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g filter="url(#tb-shadow)">
+    <!-- Teal left facet -->
+    <polygon points="32,8 8,52 32,39" fill="#0f766e"/>
+    <!-- Amber right facet -->
+    <polygon points="32,8 32,39 56,52" fill="#d97706"/>
+    <!-- Gold base facet -->
+    <polygon points="8,52 32,39 56,52" fill="#fbbf24"/>
+  </g>
+</svg>

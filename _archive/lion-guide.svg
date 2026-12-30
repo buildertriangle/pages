@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YT Helper Lion Guide">
+  <!-- Subtle ground shadow -->
+  <polygon points="44,214 176,214 164,206 58,206" fill="#0F172A" opacity="0.09"/>
+
+  <!-- Far legs -->
+  <polygon points="74,158 94,158 88,210 68,210" fill="#B45309"/>
+  <polygon points="128,160 148,160 152,210 132,210" fill="#B45309"/>
+
+  <!-- Tail with dark russet tuft -->
+  <polygon points="56,134 36,166 43,170 60,140" fill="#D97706"/>
+  <polygon points="36,166 24,174 30,182 43,170" fill="#7C2D12"/>
+
+  <!-- Muscular lion torso -->
+  <polygon points="56,132 90,104 152,110 112,144" fill="#FBBF24"/>
+  <polygon points="56,132 112,144 62,166" fill="#D97706"/>
+  <polygon points="152,110 112,144 152,164" fill="#F59E0B"/>
+  <polygon points="62,166 112,144 152,164 108,174" fill="#B45309"/>
+
+  <!-- Standing near legs with paws -->
+  <polygon points="60,156 80,156 78,204 58,204" fill="#F59E0B"/>
+  <polygon points="60,156 80,156 68,204" fill="#D97706"/>
+  <polygon points="56,204 82,204 80,212 58,212" fill="#FDE68A"/>
+  <polygon points="116,158 138,158 140,204 116,204" fill="#FBBF24"/>
+  <polygon points="116,158 138,158 126,204" fill="#D97706"/>
+  <polygon points="114,204 142,204 140,212 116,212" fill="#FDE68A"/>
+
+  <!-- Raised welcoming guiding paw -->
+  <polygon points="146,150 162,140 198,118 190,134" fill="#FBBF24"/>
+  <polygon points="146,150 190,134 206,128 162,140" fill="#F59E0B"/>
+  <polygon points="190,134 198,118 216,104 208,124" fill="#D97706"/>
+  <polygon points="208,124 216,104 222,112 212,126" fill="#FDE68A"/>
+
+  <!-- Full layered russet mane -->
+  <polygon points="136,68 174,70 156,102" fill="#B45309"/>
+  <polygon points="174,70 194,104 156,102" fill="#9A3412"/>
+  <polygon points="136,68 156,102 114,106" fill="#9A3412"/>
+  <polygon points="114,106 156,102 132,152" fill="#7C2D12"/>
+  <polygon points="156,102 194,104 176,144" fill="#78350F"/>
+  <polygon points="132,152 156,102 176,144" fill="#9A3412"/>
+
+  <!-- Head & muzzle -->
+  <polygon points="152,82 184,90 176,126 146,114" fill="#FBBF24"/>
+  <polygon points="184,90 198,116 176,126" fill="#FDE68A"/>
+  <polygon points="146,114 176,126 164,134" fill="#F59E0B"/>
+  <polygon points="148,68 164,70 154,84" fill="#D97706"/>
+  <polygon points="151,72 160,73 154,80" fill="#7C2D12"/>
+  <polygon points="166,98 178,100 172,106" fill="#1C1917"/>
+  <polygon points="170,99 173,100 171,102" fill="#FEF3C7"/>
+  <polygon points="188,112 198,116 190,122" fill="#1C1917"/>
+
+  <!-- Golden sparkles -->
+  <polygon points="224,74 227,84 237,87 227,90 224,100 221,90 211,87 221,84" fill="#FDE047"/>
+  <polygon points="200,56 202,62 208,64 202,66 200,72 198,66 192,64 198,62" fill="#F59E0B"/>
+</svg>

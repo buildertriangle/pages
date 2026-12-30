@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YT Helper Lion Running">
+  <!-- Speed lines & dust facets -->
+  <polygon points="14,174 38,168 28,180" fill="#CBD5E1"/>
+  <polygon points="28,184 52,178 44,190" fill="#94A3B8"/>
+  <line x1="20" y1="124" x2="56" y2="124" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="12" y1="142" x2="42" y2="142" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Streaming tail -->
+  <polygon points="66,118 28,108 26,116 64,126" fill="#D97706"/>
+  <polygon points="28,108 12,100 18,116 26,116" fill="#7C2D12"/>
+
+  <!-- Far legs -->
+  <polygon points="70,138 92,134 54,186 38,178" fill="#B45309"/>
+  <polygon points="146,136 168,132 198,176 182,186" fill="#B45309"/>
+
+  <!-- Dynamic bounding body -->
+  <polygon points="66,110 158,98 180,126 156,144 82,146 62,126" fill="#F59E0B"/>
+  <polygon points="66,110 158,98 118,128" fill="#FBBF24"/>
+  <polygon points="158,98 180,126 118,128" fill="#D97706"/>
+  <polygon points="118,128 180,126 156,144" fill="#B45309"/>
+
+  <!-- Near legs with sculpted paws -->
+  <polygon points="84,136 104,134 68,190 52,182" fill="#FBBF24"/>
+  <polygon points="50,182 68,190 62,197 46,190" fill="#FDE68A"/>
+  <polygon points="164,126 184,124 222,164 206,176" fill="#FBBF24"/>
+  <polygon points="164,126 184,124 196,154" fill="#D97706"/>
+  <polygon points="206,176 222,164 230,172 214,182" fill="#FDE68A"/>
+
+  <!-- Layered russet mane -->
+  <polygon points="142,72 192,74 202,116 174,142 134,132 126,96" fill="#9A3412"/>
+  <polygon points="142,72 192,74 164,104" fill="#B45309"/>
+  <polygon points="126,96 164,104 134,132" fill="#78350F"/>
+  <polygon points="164,104 202,116 174,142" fill="#7C2D12"/>
+
+  <!-- Focused head -->
+  <polygon points="178,80 214,88 210,118 176,120" fill="#FBBF24"/>
+  <polygon points="214,88 228,104 210,118" fill="#FDE68A"/>
+  <polygon points="178,70 194,68 190,86" fill="#D97706"/>
+  <polygon points="181,73 190,72 188,82" fill="#7C2D12"/>
+  <polygon points="196,94 206,96 202,102" fill="#1C1917"/>
+  <polygon points="220,100 228,104 220,108" fill="#1C1917"/>
+</svg>
