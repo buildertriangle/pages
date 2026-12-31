@@ -1181,3 +1181,18 @@ footer a:hover {
   font-size: 0.92rem;
   max-width: 680px;
 }
+
+/* Waiting / Pending Chrome Web Store button */
+.btn-waiting {
+  background: var(--surface-alt);
+  color: var(--muted);
+  border: 1px dashed var(--border-strong);
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.88;
+}
+
+.btn-waiting:hover {
+  background: var(--surface-alt);
+  transform: none;
+}
